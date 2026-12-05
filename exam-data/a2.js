@@ -25,10 +25,10 @@ window.FUSION_EXAM.a2 = {
           { segs: [{ s: "N", t: "The library will close early today, at four o'clock, because of a staff meeting. It will open as usual tomorrow at eight." }], q: "What time will the library close today?", o: ["At 4.00", "At 6.00", "At 8.00"], a: 0, e: "'close early today, at four o'clock'. Số 8 là giờ mở cửa ngày mai." }
         ] },
         { title: "Phần 2 · Hội thoại ngắn (câu 6–10)", instr: "Nghe 5 đoạn hội thoại ngắn. Chọn đáp án đúng A, B hoặc C.", kind: "mcq", items: [
-          { segs: [{ s: "A", t: "Would you like tea or coffee?" }, { s: "B", t: "Coffee, please. With no sugar." }], q: "What does the man want to drink?", o: ["Tea with sugar", "Coffee without sugar", "Coffee with sugar"], a: 1, e: "'Coffee, with no sugar' = cà phê không đường." },
-          { segs: [{ s: "A", t: "Which shirt do you like, the red one or the blue one?" }, { s: "B", t: "The red one is nice, but I prefer the blue one." }], q: "Which shirt does he choose?", o: ["The red one", "The blue one", "The white one"], a: 1, e: "'I prefer the blue one' = anh ấy thích cái xanh hơn." },
+          { segs: [{ s: "A", t: "Would you like tea or coffee?" }, { s: "B", t: "Coffee, please. With no sugar." }], q: "What does the woman want to drink?", o: ["Tea with sugar", "Coffee without sugar", "Coffee with sugar"], a: 1, e: "'Coffee, with no sugar' = cà phê không đường." },
+          { segs: [{ s: "A", t: "Which shirt do you like, the red one or the blue one?" }, { s: "B", t: "The red one is nice, but I prefer the blue one." }], q: "Which shirt does the woman prefer?", o: ["The red one", "The blue one", "The white one"], a: 1, e: "'I prefer the blue one' = anh ấy thích cái xanh hơn." },
           { segs: [{ s: "A", t: "How do you go to work, Lan?" }, { s: "B", t: "I usually go by motorbike, but today it is raining, so I am taking the bus." }], q: "How does Lan go to work today?", o: ["By motorbike", "By bus", "On foot"], a: 1, e: "Chú ý 'today' và 'but': hôm nay đi xe buýt." },
-          { segs: [{ s: "A", t: "Is your sister at home?" }, { s: "B", t: "No, she is at school. She will be back at five." }], q: "When will the girl's sister come home?", o: ["At 4.00", "At 5.00", "At 6.00"], a: 1, e: "'back at five' = về lúc 5 giờ." },
+          { segs: [{ s: "A", t: "Is your sister at home?" }, { s: "B", t: "No, she is at school. She will be back at five." }], q: "When will the woman's sister come home?", o: ["At 4.00", "At 5.00", "At 6.00"], a: 1, e: "'back at five' = về lúc 5 giờ." },
           { segs: [{ s: "A", t: "What is the weather like in Hue?" }, { s: "B", t: "It is cloudy and cold now. Take a warm coat." }], q: "What should the man take to Hue?", o: ["An umbrella", "A hat", "A warm coat"], a: 2, e: "'Take a warm coat' = hãy mang áo ấm." }
         ] },
         { title: "Phần 3 · Điền form (câu 11–15)", instr: "Nghe một cuộc gọi đăng ký khóa học. Điền vào chỗ trống. Mỗi chỗ KHÔNG QUÁ 3 TỪ và/hoặc MỘT SỐ.", kind: "fill",
@@ -56,17 +56,17 @@ window.FUSION_EXAM.a2 = {
           ] },
         { title: "Phần 4 · Hội thoại dài (câu 16–20)", instr: "Nghe một cuộc gọi đặt vé xem phim. Chọn đáp án đúng A, B hoặc C.", kind: "mcq",
           segs: [
-            { s: "A", t: "Galaxy Cinema. Can I help you?" },
-            { s: "B", t: "Hello. I would like to book tickets for tonight's film, Sea Dreams." },
-            { s: "A", t: "Certainly. How many tickets do you need?" },
-            { s: "B", t: "Four. Two adults and two children." },
-            { s: "A", t: "There are two shows tonight, at five fifteen and at seven forty-five." },
-            { s: "B", t: "Seven forty-five is better. My children finish school at five." },
-            { s: "A", t: "OK. Adult tickets are eighty thousand dong, and children's tickets are fifty thousand dong." },
-            { s: "B", t: "So that is two hundred and sixty thousand dong in total." },
-            { s: "A", t: "That is right. Would you like to pay by card or in cash?" },
-            { s: "B", t: "I will pay in cash when I arrive." },
-            { s: "A", t: "Fine. Please come twenty minutes before the film starts." }
+            { s: "B", t: "Galaxy Cinema. Can I help you?" },
+            { s: "A", t: "Hello. I would like to book tickets for tonight's film, Sea Dreams." },
+            { s: "B", t: "Certainly. How many tickets do you need?" },
+            { s: "A", t: "Four. Two adults and two children." },
+            { s: "B", t: "There are two shows tonight, at five fifteen and at seven forty-five." },
+            { s: "A", t: "Seven forty-five is better. My children finish school at five." },
+            { s: "B", t: "OK. Adult tickets are eighty thousand dong, and children's tickets are fifty thousand dong." },
+            { s: "A", t: "So that is two hundred and sixty thousand dong in total." },
+            { s: "B", t: "That is right. Would you like to pay by card or in cash?" },
+            { s: "A", t: "I will pay in cash when I arrive." },
+            { s: "B", t: "Fine. Please come twenty minutes before the film starts." }
           ],
           items: [
             { q: "Which cinema does the man call?", o: ["Star Cinema", "Galaxy Cinema", "Sun Cinema"], a: 1, e: "Nhân viên mở đầu: 'Galaxy Cinema'." },
