@@ -242,3 +242,43 @@ window.FUSION_EXAM.b1 = {
     }
   ]
 };
+
+/* ---- Bổ sung Đề 1: Ngữ pháp (chia động từ, tìm lỗi sai) và Viết lại câu ---- */
+(() => {
+  const t = window.FUSION_EXAM.b1.tests[0];
+  t.grammar.blocks.push(
+    { title: "Ngữ pháp 2 · Chia động từ trong ngoặc (10 câu)", instr: "Viết dạng đúng của động từ trong ngoặc.", kind: "fill", items: [
+      { q: "If I (win) ____ the lottery, I would buy a big house.", ans: ["won"], u: "U29", e: "Điều kiện loại 2: If + quá khứ đơn." },
+      { q: "By the time we arrived, the film (already / start) ____.", ans: ["had already started"], u: "U098", e: "Xảy ra trước một mốc quá khứ → quá khứ hoàn thành." },
+      { q: "This house (build) ____ in 1990.", ans: ["was built"], u: "U17", e: "Bị động quá khứ đơn." },
+      { q: "She enjoys (swim) ____ in the sea.", ans: ["swimming"], u: "U23", e: "enjoy + V-ing." },
+      { q: "I wish I (not / eat) ____ so much yesterday.", ans: ["had not eaten", "hadn't eaten"], u: "U30", e: "Wish về quá khứ → had + V3." },
+      { q: "By next month, they (live) ____ here for ten years.", ans: ["will have lived"], u: "U099", e: "By + mốc tương lai → tương lai hoàn thành." },
+      { q: "He (work) ____ in this company since 2018.", ans: ["has worked", "has been working"], u: "U097", e: "since + mốc thời gian → hiện tại hoàn thành (tiếp diễn)." },
+      { q: "The report must (finish) ____ by Friday.", ans: ["be finished"], u: "U17", e: "Bị động với modal: must be + V3." },
+      { q: "While I (cook) ____, the phone rang.", ans: ["was cooking"], u: "U095", e: "Hành động đang diễn ra bị xen ngang → quá khứ tiếp diễn." },
+      { q: "I would rather (stay) ____ at home tonight.", ans: ["stay"], u: "U23", e: "would rather + V nguyên mẫu." }
+    ] },
+    { title: "Ngữ pháp 3 · Tìm lỗi sai (5 câu)", instr: "Chọn phần SAI trong mỗi câu.", kind: "mcq", items: [
+      { q: "She suggested to go to the cinema.", o: ["She", "suggested", "to go", "to the cinema"], a: 2, u: "U23", e: "suggest + V-ing." },
+      { q: "If I would have more time, I would travel more.", o: ["If I", "would have", "more time", "would travel"], a: 1, u: "U29", e: "Mệnh đề If loại 2 dùng quá khứ đơn: If I had." },
+      { q: "The man who his car was stolen called the police.", o: ["The man", "who his car", "was stolen", "called the police"], a: 1, u: "U14", e: "Sở hữu → whose car." },
+      { q: "Despite of the rain, we went out.", o: ["Despite of", "the rain", "we", "went out"], a: 0, u: "U28", e: "Despite + N (không có of); in spite of mới có of." },
+      { q: "Neither of the students were late.", o: ["Neither of", "the students", "were", "late"], a: 2, u: "U19", e: "Neither of + N số nhiều → động từ số ít: was." }
+    ] }
+  );
+  t.rewrite = { time: 20, blocks: [
+    { title: "Viết lại câu (10 câu)", instr: "Viết lại câu sao cho nghĩa không đổi, theo gợi ý. Chỉ điền phần còn thiếu.", kind: "fill", items: [
+      { q: "They built this bridge in 1998.\nThis bridge ____ in 1998.", ans: ["was built", "was built by them"], u: "U17", e: "Chủ động → bị động quá khứ đơn." },
+      { q: "I don't have enough money, so I can't buy this laptop.\nIf I ____ enough money, I could buy this laptop.", ans: ["had"], u: "U29", e: "Điều kiện loại 2 (không có thật ở hiện tại)." },
+      { q: "She regrets not studying harder.\nShe wishes she ____ harder.", ans: ["had studied"], u: "U30", e: "Wish về quá khứ → had + V3." },
+      { q: "The woman is my aunt. She lives next door.\nThe woman ____ lives next door is my aunt.", ans: ["who", "that"], u: "U14", e: "Đại từ quan hệ thay cho người: who/that." },
+      { q: "The man who is standing there is my teacher.\nThe man ____ there is my teacher.", ans: ["standing"], u: "U15", e: "Rút gọn mệnh đề quan hệ chủ động → V-ing." },
+      { q: "Although he was tired, he kept working.\nIn spite of ____, he kept working.", ans: ["being tired", "his tiredness"], u: "U28", e: "In spite of + V-ing / danh từ." },
+      { q: "My brother is taller than I am.\nI am not ____ my brother.", ans: ["as tall as", "so tall as"], u: "U21", e: "So sánh hơn → so sánh bằng phủ định." },
+      { q: "She started playing the piano five years ago.\nShe has played the piano ____ five years.", ans: ["for"], u: "U097", e: "for + khoảng thời gian." },
+      { q: "It is wrong to smoke here.\nYou ____ smoke here.", ans: ["must not", "mustn't"], u: "U13", e: "mustn't = cấm." },
+      { q: "It is a good idea for you to see a doctor.\nYou ____ see a doctor.", ans: ["should", "ought to", "had better"], u: "U13", e: "Lời khuyên: should." }
+    ] }
+  ] };
+})();
