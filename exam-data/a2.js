@@ -207,3 +207,43 @@ window.FUSION_EXAM.a2 = {
     }
   ]
 };
+
+/* ---- Bổ sung Đề 1: Ngữ pháp (chia động từ, tìm lỗi sai) và Viết lại câu ---- */
+(() => {
+  const t = window.FUSION_EXAM.a2.tests[0];
+  t.grammar.blocks.push(
+    { title: "Ngữ pháp 2 · Chia động từ trong ngoặc (10 câu)", instr: "Viết dạng đúng của động từ trong ngoặc. Điền đáp án vào ô trống.", kind: "fill", items: [
+      { q: "My father (work) ____ in a hospital.", ans: ["works"], u: "U091", e: "My father = he → works." },
+      { q: "We (visit) ____ our grandparents last Sunday.", ans: ["visited"], u: "U092", e: "last Sunday → quá khứ đơn." },
+      { q: "Look! It (rain) ____ now.", ans: ["is raining"], u: "U094", e: "Look!/now → hiện tại tiếp diễn." },
+      { q: "I (not / see) ____ him since last year.", ans: ["have not seen", "haven't seen"], u: "U097", e: "since + mốc thời gian → hiện tại hoàn thành." },
+      { q: "She (be) ____ at home when I called her.", ans: ["was"], u: "U092", e: "Quá khứ của to be với she: was." },
+      { q: "They (play) ____ football when it started to rain.", ans: ["were playing"], u: "U095", e: "Đang làm thì bị xen ngang → quá khứ tiếp diễn." },
+      { q: "I think she (pass) ____ the exam.", ans: ["will pass"], u: "U093", e: "I think + dự đoán → will + V." },
+      { q: "If you (study) ____ hard, you will pass the test.", ans: ["study"], u: "U29", e: "Điều kiện loại 1: If + hiện tại đơn." },
+      { q: "The windows (clean) ____ every week.", ans: ["are cleaned"], u: "U17", e: "Bị động hiện tại đơn: are + V3." },
+      { q: "My sister is (tall) ____ than me.", ans: ["taller"], u: "U21", e: "So sánh hơn của tính từ ngắn: tall → taller." }
+    ] },
+    { title: "Ngữ pháp 3 · Tìm lỗi sai (5 câu)", instr: "Chọn phần SAI trong mỗi câu.", kind: "mcq", items: [
+      { q: "She don't like coffee.", o: ["She", "don't", "like", "coffee"], a: 1, u: "U091", e: "She + doesn't." },
+      { q: "We goes to school by bike.", o: ["We", "goes", "to school", "by bike"], a: 1, u: "U091", e: "We + go (không thêm es)." },
+      { q: "He is more tall than his brother.", o: ["He is", "more tall", "than", "his brother"], a: 1, u: "U21", e: "Tính từ ngắn: taller." },
+      { q: "There is many people in the park.", o: ["There is", "many", "people", "in the park"], a: 0, u: "U07", e: "many people (số nhiều) → There are." },
+      { q: "I have lived here since five years.", o: ["have lived", "here", "since", "five years"], a: 2, u: "U097", e: "Khoảng thời gian dùng for, mốc thời gian mới dùng since." }
+    ] }
+  );
+  t.rewrite = { time: 15, blocks: [
+    { title: "Viết lại câu (10 câu)", instr: "Viết lại câu sao cho nghĩa không đổi, theo gợi ý. Chỉ điền phần còn thiếu.", kind: "fill", items: [
+      { q: "I started learning English two years ago.\nI have learnt English ____.", ans: ["for two years", "for 2 years"], u: "U097", e: "started … ago → have + V3 + for + khoảng thời gian." },
+      { q: "My house is smaller than yours.\nYour house is ____ my house.", ans: ["bigger than", "larger than"], u: "U21", e: "Đổi tính từ trái nghĩa và đảo chủ ngữ." },
+      { q: "She is a good singer.\nShe sings ____.", ans: ["well"], u: "U11", e: "Danh từ/tính từ → trạng từ: good → well." },
+      { q: "People speak English all over the world.\nEnglish ____ all over the world.", ans: ["is spoken"], u: "U17", e: "Bị động hiện tại đơn: is/are + V3." },
+      { q: "Although it was cold, we went swimming.\nDespite ____, we went swimming.", ans: ["the cold weather", "the cold"], u: "U28", e: "Despite + danh từ." },
+      { q: "It is wrong to forget to lock the door.\nYou ____ forget to lock the door.", ans: ["must not", "mustn't"], u: "U13", e: "mustn't = cấm đoán / không được." },
+      { q: "There aren't any eggs in the fridge.\nThere are ____ eggs in the fridge.", ans: ["no"], u: "U20", e: "not any = no." },
+      { q: "She is too young to drive.\nShe is not ____ to drive.", ans: ["old enough"], u: "U31", e: "too + adj = not + adj trái nghĩa + enough." },
+      { q: "This is my pen.\nThis pen is ____.", ans: ["mine"], u: "U12", e: "Đại từ sở hữu của I là mine." },
+      { q: "I last saw him in 2020.\nI haven't seen him ____ 2020.", ans: ["since"], u: "U097", e: "last + mốc thời gian → haven't + V3 + since." }
+    ] }
+  ] };
+})();
